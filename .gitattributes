@@ -1,0 +1,11 @@
+# 文本：统一以LF存入Git；检出时由Git按平台处理
+* text=auto eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# 二进制：禁止换行/文本diff转换
+*.pdf binary
+*.docx binary

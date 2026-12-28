@@ -1,0 +1,60 @@
+# ===== 凭证、密钥和本机环境 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.netrc
+.git-credentials
+credentials.json
+credentials*.json
+service-account*.json
+secrets/
+*.secret
+*.token
+
+# ===== 编辑器、系统和缓存 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+env/
+node_modules/
+.vscode/
+.idea/
+
+# ===== 本项目：本地保留但不纳入Git =====
+# 旧版Word考纲副本：非官方原件、与官方PDF重复，且文档元数据含个人姓名
+/2027年专升本考纲.docx
+
+# 由官方PDF机器提取的派生检索文本：公式可能乱码，可由PDF重新生成，避免与官方原件重复
+/考纲/官方来源/2027官方考试要求_逐页文本.txt
+
+# 第三方计算机PDF：体积大、来源/授权/准确性未逐题核实，且其中一份超过GitHub 100MB单文件限制
+/计算机/*.pdf
+/计算机/**/*.pdf
+
+# 空占位目录
+/新建文件夹/
